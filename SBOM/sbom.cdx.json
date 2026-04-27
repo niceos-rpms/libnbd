@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.com/nbdkit/libnbd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libnbd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnbd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "234279dbd78324346f2ba37ad5fdbea796bec38f708e7ef2852519010ce3c098"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "719d95d60e69ceca235141c27c9d13028eeee93c13e09d989e9c46126d6a2d35"
+        }
+      ],
+      "purl": "pkg:rpm/libnbd@1.24.0-1",
+      "type": "library",
+      "version": "1.24.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f5bdafd6618dde23f0718ad594d63890a6e6d8caa1e4b00f3a435c700417e6ef"
+        }
+      ],
+      "name": "libnbd-1.24.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libnbd-1.24.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.com/nbdkit/libnbd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libnbd",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnbd"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "234279dbd78324346f2ba37ad5fdbea796bec38f708e7ef2852519010ce3c098"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "719d95d60e69ceca235141c27c9d13028eeee93c13e09d989e9c46126d6a2d35"
+        }
+      ],
+      "purl": "pkg:rpm/libnbd@1.24.0-1",
+      "type": "library",
+      "version": "1.24.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

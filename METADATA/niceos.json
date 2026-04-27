@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.5,
+      "cpe": "cpe:2.3:a:nbdkit:libnbd:*:*:*:*:*:*:*:*",
+      "reason": "gitlab nbdkit/libnbd"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libnbd:libnbd:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "pod2man",
+      "autoconf",
+      "automake",
+      "bash-completion",
+      "fuse3",
+      "fuse3-devel",
+      "gcc",
+      "glib2-devel",
+      "gnutls-devel",
+      "libtool",
+      "libxml2-devel",
+      "make",
+      "pkgconfig",
+      "python3-devel"
+    ],
+    "Requires": [
+      "bash-completion >= 2.0",
+      "libnbd = 1.24.0-1",
+      "libnbd(x86-64) = 1.24.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libnbd@1.24.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "719d95d60e69ceca235141c27c9d13028eeee93c13e09d989e9c46126d6a2d35",
+  "metadata_format": 2,
+  "package_dir": "libnbd",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libnbd.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libnbd-1.24.0.tar.gz",
+        "gost12": "417ca572a7a2f10b57c964fa18ecfb1a92b7f88ab8d194f0803cfeb959e7c8f2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libnbd-1.24.0.tar.gz",
+        "remote_url": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz",
+        "sha256": "f5bdafd6618dde23f0718ad594d63890a6e6d8caa1e4b00f3a435c700417e6ef",
+        "size": 1621956,
+        "token": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz",
+        "wanted": "libnbd-1.24.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.24.0-1",
+    "gost12": "78f6e23ce5574ced9d0cfb32aa7faa367eaced9af84b981cc55a9a9a485070e9",
+    "license": "LGPL-2.0-or-later AND BSD-3-Clause",
+    "name_tag": "libnbd",
+    "preprocessed_sha256": "26f608b5e5dc157e90bcd145792c0477f9f505927fc37dbde7b7b24490f12750",
+    "release": "1",
+    "sha256": "234279dbd78324346f2ba37ad5fdbea796bec38f708e7ef2852519010ce3c098",
+    "summary": "NBD client library in userspace",
+    "url": "https://gitlab.com/nbdkit/libnbd",
+    "version": "1.24.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [
+      "nbdkit/libnbd"
+    ],
+    "hosts": [
+      "gitlab.com",
+      "libguestfs.org"
+    ]
+  }
+}
