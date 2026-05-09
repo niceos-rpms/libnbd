@@ -6,7 +6,7 @@
 %{!?bash_completions_dir:%global bash_completions_dir %{_datadir}/bash-completion/completions}
 
 Name:           libnbd
-Version:        1.24.0
+Version:        1.24.2
 Release:        1%{?dist}
 Summary:        NBD client library in userspace
 Summary(ru):    Пользовательская библиотека клиента NBD
@@ -38,8 +38,11 @@ BuildRequires:  gnutls-devel
 BuildRequires:  libxml2-devel
 BuildRequires:  make
 BuildRequires:  pkgconfig
-BuildRequires:  /usr/bin/pod2man
-
+BuildRequires:  nettle-devel
+BuildRequires:  libtasn1-devel
+BuildRequires:  libidn2-devel
+BuildRequires:  p11-kit-devel
+BuildRequires:  gmp-devel
 # RU: nbdfuse.
 # EN: nbdfuse.
 BuildRequires:  fuse3
@@ -55,7 +58,8 @@ BuildRequires:  glib2-devel
 
 # RU: bash-completion.
 # EN: bash-completion.
-BuildRequires:  bash-completion
+BuildRequires:  bash-completion-devel
+BuildRequires:	perl
 
 %if %{with ublk}
 # RU: nbdublk.
@@ -211,6 +215,7 @@ gpgv --keyring '%{SOURCE2}' '%{SOURCE1}' '%{SOURCE0}'
 autoreconf -i
 
 %build
+export PKG_CONFIG_PATH="%{_libdir}/pkgconfig:%{_datadir}/pkgconfig:/usr/lib/pkgconfig:/usr/share/pkgconfig"
 %configure \
     --disable-static \
     --with-extra='%{name}-%{version}-%{release}' \
@@ -363,5 +368,14 @@ skip_test tests/connect-tcp6
 %{bash_completions_dir}/nbdzero
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 1.24.2-1
+- EN: - Update libnbd from 1.24.0 to 1.24.2.
+- Refresh the upstream source tarball reference for the 1.24-stable branch.
+- Upstream point release with build/test and Go-binding hygiene changes; no SONAME/ABI change observed in the reviewed evidence.
+- RU: - Обновить libnbd с 1.24.0 до 1.24.2.
+- Обновить ссылку на исходный tarball для ветки 1.24-stable.
+- Патч-релиз upstream с изменениями в сборке/тестах и обслуживанием Go-биндингов; по проверенным данным изменений SONAME/ABI не видно.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 1.24.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
