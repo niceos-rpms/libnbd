@@ -23,7 +23,7 @@
     "dir": "libnbd",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "1.24.0-1",
+    "evr": "1.24.2-1",
     "name": "libnbd",
     "release": "1",
     "version": "1.24.0"

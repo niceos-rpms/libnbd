@@ -38,8 +38,11 @@ BuildRequires:  gnutls-devel
 BuildRequires:  libxml2-devel
 BuildRequires:  make
 BuildRequires:  pkgconfig
-BuildRequires:  /usr/bin/pod2man
-
+BuildRequires:  nettle-devel
+BuildRequires:  libtasn1-devel
+BuildRequires:  libidn2-devel
+BuildRequires:  p11-kit-devel
+BuildRequires:  gmp-devel
 # RU: nbdfuse.
 # EN: nbdfuse.
 BuildRequires:  fuse3
@@ -55,7 +58,8 @@ BuildRequires:  glib2-devel
 
 # RU: bash-completion.
 # EN: bash-completion.
-BuildRequires:  bash-completion
+BuildRequires:  bash-completion-devel
+BuildRequires:	perl
 
 %if %{with ublk}
 # RU: nbdublk.
@@ -211,6 +215,7 @@ gpgv --keyring '%{SOURCE2}' '%{SOURCE1}' '%{SOURCE0}'
 autoreconf -i
 
 %build
+export PKG_CONFIG_PATH="%{_libdir}/pkgconfig:%{_datadir}/pkgconfig:/usr/lib/pkgconfig:/usr/share/pkgconfig"
 %configure \
     --disable-static \
     --with-extra='%{name}-%{version}-%{release}' \
