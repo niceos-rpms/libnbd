@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "libnbd-1.24.0.tar.gz",
-      "gost12": "417ca572a7a2f10b57c964fa18ecfb1a92b7f88ab8d194f0803cfeb959e7c8f2",
+      "dst_name": "libnbd-1.24.2.tar.gz",
+      "gost12": "f27b050c5f70015326bbc57cb80c20fd83d59ff3cc6f45e68c257e3bb5ad9758",
       "index": 0,
       "kind": "Source",
-      "pool_path": "libnbd-1.24.0.tar.gz",
-      "remote_url": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz",
-      "sha256": "f5bdafd6618dde23f0718ad594d63890a6e6d8caa1e4b00f3a435c700417e6ef",
-      "size": 1621956,
-      "token": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz",
-      "wanted": "libnbd-1.24.0.tar.gz"
+      "pool_path": "libnbd-1.24.2.tar.gz",
+      "remote_url": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.2.tar.gz",
+      "sha256": "4039cafb89c26f2c3f28fc16af7344d0cdd08845a27ce8c5c10efb2ca66bdfd2",
+      "size": 1621950,
+      "token": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.2.tar.gz",
+      "wanted": "libnbd-1.24.2.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -26,7 +26,7 @@
     "evr": "1.24.2-1",
     "name": "libnbd",
     "release": "1",
-    "version": "1.24.0"
+    "version": "1.24.2"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libnbd.spec",
-    "gost12": "914a51e27c21e3ef9fcbb9da9622edff690846d7b8016efad0266d5bbcce4067",
-    "preprocessed_sha256": "96317163baad43eefc0211c021d93cbb002cc9f506d2bfcfad0946b1d10a279e",
-    "sha256": "bd531577841aa61e23a8b7fa386d18d24ca66870f86e96c9f24c30625ca5d40c"
+    "gost12": "4a390df3a0837b466924eba753f131c466a5f00044c8b610e867a37072313212",
+    "preprocessed_sha256": "64c5039a610e4575756926691443ea4e1f42884f49bebf9c6f0ab9eff4b65542",
+    "sha256": "5316d12a55212c8673355c873dd3f2a2bc142e2774725641b0c8440ef82a649a"
   }
 }

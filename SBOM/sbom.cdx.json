@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.24.0-1"
+          "value": "1.24.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "bd531577841aa61e23a8b7fa386d18d24ca66870f86e96c9f24c30625ca5d40c"
+          "value": "5316d12a55212c8673355c873dd3f2a2bc142e2774725641b0c8440ef82a649a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b7ff57beed7f729254a481cbe4014f069b9e6a12372bf012254e722d0abeb9ce"
+          "value": "b869012638e9ded8ebc306cb6990861fdfeeb32c83f8bf8ba59e4a4e20035d3b"
         }
       ],
-      "purl": "pkg:rpm/libnbd@1.24.0-1",
+      "purl": "pkg:rpm/libnbd@1.24.2-1",
       "type": "library",
-      "version": "1.24.0-1"
+      "version": "1.24.2-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f5bdafd6618dde23f0718ad594d63890a6e6d8caa1e4b00f3a435c700417e6ef"
+          "content": "4039cafb89c26f2c3f28fc16af7344d0cdd08845a27ce8c5c10efb2ca66bdfd2"
         }
       ],
-      "name": "libnbd-1.24.0.tar.gz",
+      "name": "libnbd-1.24.2.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.0.tar.gz"
+          "value": "https://libguestfs.org/download/libnbd/1.24-stable/libnbd-1.24.2.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "libnbd-1.24.0.tar.gz"
+          "value": "libnbd-1.24.2.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.24.0-1"
+          "value": "1.24.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "bd531577841aa61e23a8b7fa386d18d24ca66870f86e96c9f24c30625ca5d40c"
+          "value": "5316d12a55212c8673355c873dd3f2a2bc142e2774725641b0c8440ef82a649a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b7ff57beed7f729254a481cbe4014f069b9e6a12372bf012254e722d0abeb9ce"
+          "value": "b869012638e9ded8ebc306cb6990861fdfeeb32c83f8bf8ba59e4a4e20035d3b"
         }
       ],
-      "purl": "pkg:rpm/libnbd@1.24.0-1",
+      "purl": "pkg:rpm/libnbd@1.24.2-1",
       "type": "library",
-      "version": "1.24.0-1"
+      "version": "1.24.2-1"
     },
     "tools": [
       {
