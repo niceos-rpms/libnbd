@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libnbd.spec",
-    "gost12": "78f6e23ce5574ced9d0cfb32aa7faa367eaced9af84b981cc55a9a9a485070e9",
-    "preprocessed_sha256": "26f608b5e5dc157e90bcd145792c0477f9f505927fc37dbde7b7b24490f12750",
-    "sha256": "234279dbd78324346f2ba37ad5fdbea796bec38f708e7ef2852519010ce3c098"
+    "gost12": "914a51e27c21e3ef9fcbb9da9622edff690846d7b8016efad0266d5bbcce4067",
+    "preprocessed_sha256": "96317163baad43eefc0211c021d93cbb002cc9f506d2bfcfad0946b1d10a279e",
+    "sha256": "bd531577841aa61e23a8b7fa386d18d24ca66870f86e96c9f24c30625ca5d40c"
   }
 }
